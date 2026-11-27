@@ -7,6 +7,8 @@ from ._testing__create_class import TestingCreateClass
 from ._testing__create_class import TestingCreateClassClassCreate
 from ._testing__create_facet import TestingCreateFacet
 from ._testing__create_facet import TestingCreateFacetFacetCreate
+from ._testing__create_related_unit import TestingCreateRelatedUnit
+from ._testing__create_related_unit import TestingCreateRelatedUnitRelatedUnitCreate
 from ._testing__declare_event_listener import TestingDeclareEventListener
 from ._testing__declare_event_listener import (
     TestingDeclareEventListenerEventListenerDeclare,
@@ -17,8 +19,6 @@ from ._testing__get_org_unit_history import TestingGetOrgUnitHistory
 from ._testing__get_org_unit_history import TestingGetOrgUnitHistoryOrgUnits
 from ._testing__list_events import TestingListEvents
 from ._testing__list_events import TestingListEventsEvents
-from ._testing__relate_units import TestingRelateUnits
-from ._testing__relate_units import TestingRelateUnitsRelatedUnitsUpdate
 from .async_base_client import AsyncBaseClient
 from .base_model import UNSET
 from .base_model import UnsetType
@@ -36,7 +36,7 @@ from .input_types import ListenerCreateInput
 from .input_types import OrganisationUnitCreateInput
 from .input_types import OrganisationUnitTerminateInput
 from .input_types import OrganisationUnitUpdateInput
-from .input_types import RelatedUnitsUpdateInput
+from .input_types import RelatedUnitCreateInput
 from .list_classes import ListClasses
 from .list_classes import ListClassesClasses
 from .list_files import ListFiles
@@ -454,12 +454,12 @@ class GraphQLClient(AsyncBaseClient):
         data = self.get_data(response)
         return TestingGetOrgUnitHistory.parse_obj(data).org_units
 
-    async def _testing__relate_units(
-        self, input: RelatedUnitsUpdateInput
-    ) -> TestingRelateUnitsRelatedUnitsUpdate:
+    async def _testing__create_related_unit(
+        self, input: RelatedUnitCreateInput
+    ) -> TestingCreateRelatedUnitRelatedUnitCreate:
         query = gql("""
-            mutation _Testing_RelateUnits($input: RelatedUnitsUpdateInput!) {
-              related_units_update(input: $input) {
+            mutation _Testing_CreateRelatedUnit($input: RelatedUnitCreateInput!) {
+              related_unit_create(input: $input) {
                 uuid
               }
             }
@@ -467,4 +467,4 @@ class GraphQLClient(AsyncBaseClient):
         variables: dict[str, object] = {"input": input}
         response = await self.execute(query=query, variables=variables)
         data = self.get_data(response)
-        return TestingRelateUnits.parse_obj(data).related_units_update
+        return TestingCreateRelatedUnit.parse_obj(data).related_unit_create

@@ -3,6 +3,8 @@ from ._testing__create_class import TestingCreateClass
 from ._testing__create_class import TestingCreateClassClassCreate
 from ._testing__create_facet import TestingCreateFacet
 from ._testing__create_facet import TestingCreateFacetFacetCreate
+from ._testing__create_related_unit import TestingCreateRelatedUnit
+from ._testing__create_related_unit import TestingCreateRelatedUnitRelatedUnitCreate
 from ._testing__declare_event_listener import TestingDeclareEventListener
 from ._testing__declare_event_listener import (
     TestingDeclareEventListenerEventListenerDeclare,
@@ -21,8 +23,6 @@ from ._testing__get_org_unit_history import (
 from ._testing__list_events import TestingListEvents
 from ._testing__list_events import TestingListEventsEvents
 from ._testing__list_events import TestingListEventsEventsObjects
-from ._testing__relate_units import TestingRelateUnits
-from ._testing__relate_units import TestingRelateUnitsRelatedUnitsUpdate
 from .async_base_client import AsyncBaseClient
 from .base_model import BaseModel
 from .client import GraphQLClient
@@ -457,6 +457,8 @@ __all__ = [
     "TestingCreateClassClassCreate",
     "TestingCreateFacet",
     "TestingCreateFacetFacetCreate",
+    "TestingCreateRelatedUnit",
+    "TestingCreateRelatedUnitRelatedUnitCreate",
     "TestingDeclareEventListener",
     "TestingDeclareEventListenerEventListenerDeclare",
     "TestingFetchEvent",
@@ -469,8 +471,6 @@ __all__ = [
     "TestingListEvents",
     "TestingListEventsEvents",
     "TestingListEventsEventsObjects",
-    "TestingRelateUnits",
-    "TestingRelateUnitsRelatedUnitsUpdate",
     "UpdateOrgUnit",
     "UpdateOrgUnitOrgUnitUpdate",
     "UuidsBoundClassFilter",
