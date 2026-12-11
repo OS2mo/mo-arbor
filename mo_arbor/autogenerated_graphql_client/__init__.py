@@ -32,7 +32,6 @@ from .enums import AccessLogModel
 from .enums import Collection
 from .enums import FileStore
 from .enums import GraphQLVersion
-from .enums import HardcodedActor
 from .enums import Mutator
 from .enums import OwnerInferencePriority
 from .enums import PolicySelectorKind
@@ -179,8 +178,11 @@ from .input_types import PolicyWriteRuleInput
 from .input_types import RAOpenValidityInput
 from .input_types import RAValidityInput
 from .input_types import RegistrationFilter
+from .input_types import RelatedUnitCreateInput
 from .input_types import RelatedUnitFilter
 from .input_types import RelatedUnitsUpdateInput
+from .input_types import RelatedUnitTerminateInput
+from .input_types import RelatedUnitUpdateInput
 from .input_types import RoleBindingCreateInput
 from .input_types import RoleBindingFilter
 from .input_types import RolebindingRuleCreateInput
@@ -322,7 +324,6 @@ __all__ = [
     "GraphQLClientHttpError",
     "GraphQLVersion",
     "GraphQlClientInvalidResponseError",
-    "HardcodedActor",
     "HealthFilter",
     "ITAssociationCreateInput",
     "ITAssociationTerminateInput",
@@ -434,7 +435,10 @@ __all__ = [
     "ReadFileFiles",
     "ReadFileFilesObjects",
     "RegistrationFilter",
+    "RelatedUnitCreateInput",
     "RelatedUnitFilter",
+    "RelatedUnitTerminateInput",
+    "RelatedUnitUpdateInput",
     "RelatedUnitsUpdateInput",
     "RoleBindingCreateInput",
     "RoleBindingFilter",
