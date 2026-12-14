@@ -3,6 +3,8 @@ from ._testing__create_class import TestingCreateClass
 from ._testing__create_class import TestingCreateClassClassCreate
 from ._testing__create_facet import TestingCreateFacet
 from ._testing__create_facet import TestingCreateFacetFacetCreate
+from ._testing__create_related_unit import TestingCreateRelatedUnit
+from ._testing__create_related_unit import TestingCreateRelatedUnitRelatedUnitCreate
 from ._testing__declare_event_listener import TestingDeclareEventListener
 from ._testing__declare_event_listener import (
     TestingDeclareEventListenerEventListenerDeclare,
@@ -21,8 +23,6 @@ from ._testing__get_org_unit_history import (
 from ._testing__list_events import TestingListEvents
 from ._testing__list_events import TestingListEventsEvents
 from ._testing__list_events import TestingListEventsEventsObjects
-from ._testing__relate_units import TestingRelateUnits
-from ._testing__relate_units import TestingRelateUnitsRelatedUnitsUpdate
 from .async_base_client import AsyncBaseClient
 from .base_model import BaseModel
 from .client import GraphQLClient
@@ -32,7 +32,6 @@ from .enums import AccessLogModel
 from .enums import Collection
 from .enums import FileStore
 from .enums import GraphQLVersion
-from .enums import HardcodedActor
 from .enums import Mutator
 from .enums import OwnerInferencePriority
 from .enums import PolicySelectorKind
@@ -179,8 +178,11 @@ from .input_types import PolicyWriteRuleInput
 from .input_types import RAOpenValidityInput
 from .input_types import RAValidityInput
 from .input_types import RegistrationFilter
+from .input_types import RelatedUnitCreateInput
 from .input_types import RelatedUnitFilter
 from .input_types import RelatedUnitsUpdateInput
+from .input_types import RelatedUnitTerminateInput
+from .input_types import RelatedUnitUpdateInput
 from .input_types import RoleBindingCreateInput
 from .input_types import RoleBindingFilter
 from .input_types import RolebindingRuleCreateInput
@@ -322,7 +324,6 @@ __all__ = [
     "GraphQLClientHttpError",
     "GraphQLVersion",
     "GraphQlClientInvalidResponseError",
-    "HardcodedActor",
     "HealthFilter",
     "ITAssociationCreateInput",
     "ITAssociationTerminateInput",
@@ -434,7 +435,10 @@ __all__ = [
     "ReadFileFiles",
     "ReadFileFilesObjects",
     "RegistrationFilter",
+    "RelatedUnitCreateInput",
     "RelatedUnitFilter",
+    "RelatedUnitTerminateInput",
+    "RelatedUnitUpdateInput",
     "RelatedUnitsUpdateInput",
     "RoleBindingCreateInput",
     "RoleBindingFilter",
@@ -453,6 +457,8 @@ __all__ = [
     "TestingCreateClassClassCreate",
     "TestingCreateFacet",
     "TestingCreateFacetFacetCreate",
+    "TestingCreateRelatedUnit",
+    "TestingCreateRelatedUnitRelatedUnitCreate",
     "TestingDeclareEventListener",
     "TestingDeclareEventListenerEventListenerDeclare",
     "TestingFetchEvent",
@@ -465,8 +471,6 @@ __all__ = [
     "TestingListEvents",
     "TestingListEventsEvents",
     "TestingListEventsEventsObjects",
-    "TestingRelateUnits",
-    "TestingRelateUnitsRelatedUnitsUpdate",
     "UpdateOrgUnit",
     "UpdateOrgUnitOrgUnitUpdate",
     "UuidsBoundClassFilter",
